@@ -577,6 +577,7 @@ class SACAgentHybridSingleArm(flax.struct.PyTreeNode):
                     num_spatial_blocks=8,
                     bottleneck_dim=256,
                     name=f"encoder_{image_key}",
+                    pre_pooling=False,
                 )
                 for image_key in image_keys
             }
